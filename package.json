@@ -1,0 +1,9 @@
+{
+  "name": "u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde",
+  "private": true,
+  "type": "module",
+  "description": "make.fun entry: a reusable cold email formula",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
